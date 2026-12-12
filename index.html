@@ -51,7 +51,7 @@ const seed=[
 {id:"demo1",name:"Lenovo Legion Pro 5 · RTX 5060",category:"Laptop",condition:"Used",price:0,status:"Available",specs:"Ryzen 7 · RTX 5060 8GB · 32GB RAM · 2TB SSD · 165Hz",description:"Example listing — edit the price and details in Admin.",image:"",created:3},
 {id:"demo2",name:"ASUS ROG Zephyrus G16 · RTX 5080",category:"Laptop",condition:"Used",price:0,status:"Available",specs:"Core Ultra 9 · RTX 5080 · 32GB RAM · 2TB SSD · OLED 240Hz",description:"Example listing — confirm exact specifications before publishing.",image:"",created:2},
 {id:"demo3",name:"Gaming monitor",category:"Monitor",condition:"Used",price:0,status:"Available",specs:"Add refresh rate, size and resolution in Admin.",description:"Example listing.",image:"",created:1}
-];
+];{id:"demo1",name:"Lenovo Legion Pro 5 · RTX 5060",category:"Laptop",condition:"Used",price:0,status:"Available",specs:"Ryzen 7 · RTX 5060 8GB · 32GB RAM · 2TB SSD · 165Hz",description:"Example listing — edit the price and details in Admin.",image:"",created:3},
 const $=s=>document.querySelector(s);let products=JSON.parse(localStorage.getItem("rog_products")||"null")||seed;let editing=null,admin=false;
 const wa=localStorage.getItem("rog_whatsapp")||"";function waUrl(msg="Hello, I'm interested in a product from ROG Store."){return wa?`https://wa.me/${wa.replace(/\\D/g,"")}?text=${encodeURIComponent(msg)}`:"#contact"}
 $("#topWhatsApp").href=waUrl();$("#contactWhatsApp").href=waUrl();$("#year").textContent=new Date().getFullYear();
